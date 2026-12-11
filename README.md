@@ -1,12 +1,11 @@
 # Enterprise Data Center Design — Tier III Reference Architecture
 
-![Data Center](https://img.shields.io/badge/Data_Center-132538?style=for-the-badge)
-![OpenDCIM](https://img.shields.io/badge/OpenDCIM-00858A?style=for-the-badge)
-![MySQL](https://img.shields.io/badge/MySQL-132538?style=for-the-badge&logo=mysql&logoColor=white)
-![Networking](https://img.shields.io/badge/Networking-00858A?style=for-the-badge)
-![Infrastructure](https://img.shields.io/badge/IT_Infrastructure-132538?style=for-the-badge)
-![Virtualisation](https://img.shields.io/badge/Virtualisation-00858A?style=for-the-badge)
-
+![Data Center](https://img.shields.io/badge/Data_Center-7B1113?style=for-the-badge)
+![OpenDCIM](https://img.shields.io/badge/OpenDCIM-C62828?style=for-the-badge)
+![MySQL](https://img.shields.io/badge/MySQL-7B1113?style=for-the-badge&logo=mysql&logoColor=white)
+![Networking](https://img.shields.io/badge/Networking-C62828?style=for-the-badge)
+![Infrastructure](https://img.shields.io/badge/IT_Infrastructure-7B1113?style=for-the-badge)
+![Virtualisation](https://img.shields.io/badge/Virtualisation-C62828?style=for-the-badge)
 ## Project Overview
 
 Academic group project developed for the Data Center Technology course at IPLUSO — Instituto Politécnico da Lusofonia, as part of the Higher Professional Technical Course in IT Applications for Data Science.
