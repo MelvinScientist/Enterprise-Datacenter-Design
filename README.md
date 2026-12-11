@@ -155,4 +155,4 @@ Academic Group Project — IPLUSO
 
 June 2026
 
-[LinkedIn — João Cara Nova](www.linkedin.com/in/melvin-pires-a44145280) · [GitHub](https://github.com/MelvinScientist)
+[LinkedIn — Melvin Pires](www.linkedin.com/in/melvin-pires-a44145280) · [GitHub](https://github.com/MelvinScientist)
