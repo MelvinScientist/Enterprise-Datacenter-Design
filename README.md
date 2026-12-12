@@ -146,7 +146,7 @@ The original report has been preserved. This README provides an English overview
 
 ## Authors
 
-- João Cara Nova
+- [João Cara Nova](https://github.com/joaocaranova)
 - Melvin Pires
 - Alex Filho
 - Hugo Pina
